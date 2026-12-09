@@ -8,16 +8,20 @@ plugins {
 extensions.configure<ApplicationExtension> {
     buildFeatures.buildConfig = false
     namespace = "com.bharathvishal.biometricauthentication"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
     defaultConfig {
         applicationId = "com.bharathvishal.biometricauthentication"
         vectorDrawables {
             useSupportLibrary = true
         }
-        minSdk = 23
+        minSdk = 24
         targetSdk = 37
-        versionCode = 98
-        versionName = "4.4"
+        versionCode = 99
+        versionName = "4.5"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
     buildFeatures {
