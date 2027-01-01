@@ -4,7 +4,7 @@
 <img src="Logo/icon.png" width=25%>
 </h1>
 
-A sample implementation of AndroidX biometrics API using Kotlin. Authenticate using biometrics or PIN/Password if biometrics isn't available on device. Fully implemented in Jetpack compose using Material 3 dynamic theming and also has a separate implementation with xml
+A sample implementation of AndroidX biometrics API using Kotlin. Authenticate using biometrics or PIN/Password if biometrics isn't available on device. Fully implemented in Jetpack compose using Material 3 Expressive dynamic theming and also has a separate implementation with xml
 
 &nbsp;
 ### Usage:
