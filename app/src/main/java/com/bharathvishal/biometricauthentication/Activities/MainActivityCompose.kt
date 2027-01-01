@@ -1,6 +1,6 @@
 /**
  *
- * Copyright 2018-2025 Bharath Vishal G.
+ * Copyright 2018-2027 Bharath Vishal G.
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -33,7 +33,6 @@ import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.*
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.mutableStateOf
@@ -197,7 +196,7 @@ class MainActivityCompose : AppCompatActivity(), CoroutineScope by MainScope() {
                     .fillMaxWidth()
                     .wrapContentHeight(),
                 colors = CardDefaults.cardColors(),
-                shape = RoundedCornerShape(12.dp)
+                shape = MaterialTheme.shapes.extraLarge
             ) {
                 Column(
                     modifier = Modifier
