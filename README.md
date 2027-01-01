@@ -28,7 +28,6 @@ A sample implementation of AndroidX biometrics API using Kotlin. Authenticate us
 ### Screenshots : 
 ![Screenshot 1](https://github.com/BharathVishal/Biometric-Authentication-Android/blob/master/Screenshots/1.png?s=10)
 ![Screenshot 2](https://github.com/BharathVishal/Biometric-Authentication-Android/blob/master/Screenshots/2.png?s=10)
-![Screenshot 2](https://github.com/BharathVishal/Biometric-Authentication-Android/blob/master/Screenshots/3.jpg?s=10)
 
 
 
@@ -40,14 +39,14 @@ A sample implementation of AndroidX biometrics API using Kotlin. Authenticate us
 &nbsp;
 
 ### SDK Info : 
-Min SDK : 24 | Target SDK : 36 | Gradle : 9.6.0 | Kotlin | Jetpack Compose
+Min SDK : 24 | Target SDK : 37 | Gradle : 9.6.0 | Kotlin | Jetpack Compose
 
 
 &nbsp;
 
 
 ### Android Studio Version : 
-Android Studio Rabbit 3 | 2026.2.3
+Android Studio Rabbit 3 | 2026.2.3 Patch 1
 
 
 &nbsp;
@@ -62,7 +61,7 @@ Android is a trademark of Google LLC.
 
 &nbsp;
 
-© 2020-2026. Developed by Bharath Vishal G (https://github.com/BharathVishal).
+© 2020-2027. Developed by Bharath Vishal G (https://github.com/BharathVishal).
 App logo - Fingerprint material icon.
 
 Thank you. :slightly_smiling_face:
